@@ -29,7 +29,7 @@ function App() {
                     </div>
                 </div>
             ) : (
-                <ProductList />
+               <ProductList onHome={() => setShowProductList(false)} />
             )}
         </div>
     );
